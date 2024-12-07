@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>学生成绩系统录入</title>
+    <style>
+    body,div,table,tr,th,td,a{
+        padding:0;
+        margin: 0;
+        color: #333;
+        font-size: 12px;
+        font-weight: normal;
+        line-height: 120%;
+        text-decoration: none;
+    }
+    .box{
+        width: 80%;
+        margin: 20px auto;
+    }
+    .table,td,th{
+        border-collapse: collapse;
+        border: 1px solid #ccc;
+        padding: 5px;
+    }
+    .table tr:nth-child(odd){
+        background: #eee;
+    }
+    .btn{
+        background: blue;
+        color: #ffffff;
+        border: none;
+        border-radius: 3px;
+        text-align: center;
+        padding: 5px;
+        font-size: 12px;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+    input,input:focus{
+        outline: none;
+    }
+    </style>
+</head>
+<body>
+    {% for message in get_flashed_messages() %}
+	<span>{{message}}</span>
+    {% endfor %}
+    <div class="box">
+        <a class="btn" href="/">返回</a>
+        <form action="/add_student" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <table class="table">
+            <tr>
+                <td>姓名</td>
+                <td><input type="text" name="name" id=""></td>
+            </tr>
+            <tr>
+                <td>班级</td>
+                <td><input type="text" name="class_number" id=""></td>
+            </tr>
+            <tr>
+                <td>年龄</td>
+                <td><input type="text" name="age" id=""></td>
+            </tr>
+            <tr>
+                <td>性别</td>
+                <td>
+                    <label><input type="radio" value="1" name="sex" id="">男</label>
+                    <label><input type="radio" value="0" name="sex" id="">女</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="submit" class="btn" value="提交">
+                    <a href="/" class="btn">取消</a>
+                </td>
+            <tr>
+        </table>
+        </form>
+    </div>
+</body>
+</html>

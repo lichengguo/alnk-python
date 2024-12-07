@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+    .header,.footer{
+        width: 100%;
+        height: 60px;
+        background: #00f;
+        color: #fff;
+    }
+    </style>
+    {% block css %}{% endblock %}
+</head>
+<body>
+    {% block head %}
+    <div class="header">
+        页面公共头部
+    </div>
+    {% endblock %}
+
+    {% block main %}
+
+    {% endblock %}
+
+    {% block footer %}
+    <div class="footer">
+        页面公共脚部
+    </div>
+    {% endblock %}
+</body>
+</html>

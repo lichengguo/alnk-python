@@ -1,0 +1,541 @@
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 19:22:45] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 19:22:47] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/__init__.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 19:28:17] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/manage.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 19:28:29] "GET / HTTP/1.1" 404 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/manage.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/manage.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 19:30:38] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 19:30:46] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:54] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:55] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:55] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:55] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:55] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:55] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:56] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:56] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:56] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:56] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:56] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:21:56] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/__init__.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:15] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:15] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:15] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:15] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:15] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:16] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:25] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:25] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:25] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:25] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET / HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:26] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:27] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:22:27] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:23:49] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:24:49] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:24:50] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:24:50] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:24:50] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:24:57] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:05] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:06] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:06] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:29] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:30] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:30] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:25:32] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:06] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:16] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:16] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:17] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:17] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:17] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:23] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:23] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:23] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:23] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:26:33] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:31] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:39] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:40] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:40] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:40] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:53] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:27:57] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:09] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:09] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:10] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:10] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:10] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:16] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:16] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:16] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:28:16] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/__init__.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:29:25] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/__init__.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:31:02] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:31:08] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:31:09] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO log.py:110 SHOW VARIABLES LIKE 'sql_mode'
+INFO log.py:110 ()
+INFO log.py:110 SHOW VARIABLES LIKE 'lower_case_table_names'
+INFO log.py:110 ()
+INFO log.py:110 SELECT DATABASE()
+INFO log.py:110 ()
+INFO log.py:110 show collation where `Charset` = 'utf8mb4' and `Collation` = 'utf8mb4_bin'
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test plain returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test unicode returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test collated returns' AS CHAR CHARACTER SET utf8mb4) COLLATE utf8mb4_bin AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:34:06] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:34:42] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:34:54] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:35:49] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:35:59] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:37:07] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:37:19] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:37:34] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:37:43] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:37:53] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:37:55] "GET /add_student HTTP/1.1" 404 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO log.py:110 SHOW VARIABLES LIKE 'sql_mode'
+INFO log.py:110 ()
+INFO log.py:110 SHOW VARIABLES LIKE 'lower_case_table_names'
+INFO log.py:110 ()
+INFO log.py:110 SELECT DATABASE()
+INFO log.py:110 ()
+INFO log.py:110 show collation where `Charset` = 'utf8mb4' and `Collation` = 'utf8mb4_bin'
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test plain returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test unicode returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test collated returns' AS CHAR CHARACTER SET utf8mb4) COLLATE utf8mb4_bin AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:39:24] "GET / HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:39:25] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:39:26] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:47] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:47] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:47] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:48] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:48] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:48] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:40:48] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:41:09] "GET /add_student HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:41:12] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:41:13] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:41:34] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:41:35] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:41:35] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:42:21] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:42:46] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:43:09] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:43:31] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:44:41] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:46:07] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:46:08] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:48:01] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:48:13] "POST /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:50:58] "GET /add_student HTTP/1.1" 200 -
+INFO log.py:110 SHOW VARIABLES LIKE 'sql_mode'
+INFO log.py:110 ()
+INFO log.py:110 SHOW VARIABLES LIKE 'lower_case_table_names'
+INFO log.py:110 ()
+INFO log.py:110 SELECT DATABASE()
+INFO log.py:110 ()
+INFO log.py:110 show collation where `Charset` = 'utf8mb4' and `Collation` = 'utf8mb4_bin'
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test plain returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test unicode returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test collated returns' AS CHAR CHARACTER SET utf8mb4) COLLATE utf8mb4_bin AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 INSERT INTO tb_student (name, sex, class_number, age, description) VALUES (%s, %s, %s, %s, %s)
+INFO log.py:110 ('大熊', 1, None, None, None)
+INFO log.py:110 COMMIT
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:51:04] "POST /add_student HTTP/1.1" 200 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 INSERT INTO tb_student (name, sex, class_number, age, description) VALUES (%s, %s, %s, %s, %s)
+INFO log.py:110 ('小白', 1, None, None, None)
+INFO log.py:110 COMMIT
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:51:41] "POST /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:03] "GET /add_student HTTP/1.1" 200 -
+INFO log.py:110 SHOW VARIABLES LIKE 'sql_mode'
+INFO log.py:110 ()
+INFO log.py:110 SHOW VARIABLES LIKE 'lower_case_table_names'
+INFO log.py:110 ()
+INFO log.py:110 SELECT DATABASE()
+INFO log.py:110 ()
+INFO log.py:110 show collation where `Charset` = 'utf8mb4' and `Collation` = 'utf8mb4_bin'
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test plain returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test unicode returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test collated returns' AS CHAR CHARACTER SET utf8mb4) COLLATE utf8mb4_bin AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:10] "POST /add_student HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:10] "GET /add_student?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:10] "GET /add_student?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:10] "GET /add_student?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:10] "GET /add_student?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:52:10] "GET /add_student?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:53:04] "GET /add_student HTTP/1.1" 200 -
+INFO log.py:110 SHOW VARIABLES LIKE 'sql_mode'
+INFO log.py:110 ()
+INFO log.py:110 SHOW VARIABLES LIKE 'lower_case_table_names'
+INFO log.py:110 ()
+INFO log.py:110 SELECT DATABASE()
+INFO log.py:110 ()
+INFO log.py:110 show collation where `Charset` = 'utf8mb4' and `Collation` = 'utf8mb4_bin'
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test plain returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test unicode returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test collated returns' AS CHAR CHARACTER SET utf8mb4) COLLATE utf8mb4_bin AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 INSERT INTO tb_student (name, sex, class_number, age, description) VALUES (%s, %s, %s, %s, %s)
+INFO log.py:110 ('python', 0, '13', '13', None)
+INFO log.py:110 COMMIT
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:53:10] "POST /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+INFO _internal.py:122  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:55:15] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:55:17] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:55:23] "POST /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:55:35] "POST /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:55:38] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:14] "POST /add_student HTTP/1.1" 500 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:14] "GET /add_student?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:14] "GET /add_student?__debugger__=yes&cmd=resource&f=jquery.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:14] "GET /add_student?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:14] "GET /add_student?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:14] "GET /add_student?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:33] "POST /add_student HTTP/1.1" 302 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:33] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:39] "POST /add_student HTTP/1.1" 302 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:58:39] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:59:29] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:59:37] "POST /add_student HTTP/1.1" 302 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 20:59:37] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:02] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:04] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:04] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:05] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:08] "POST /add_student HTTP/1.1" 302 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:08] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:27] "GET /add_student HTTP/1.1" 200 -
+INFO _internal.py:122  * Detected change in '/home/moluo/Desktop/stud/application/apps/index/views.py', reloading
+INFO _internal.py:122  * Restarting with stat
+WARNING _internal.py:122  * Debugger is active!
+INFO _internal.py:122  * Debugger PIN: 748-089-920
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:36] "GET /add_student HTTP/1.1" 200 -
+INFO log.py:110 SHOW VARIABLES LIKE 'sql_mode'
+INFO log.py:110 ()
+INFO log.py:110 SHOW VARIABLES LIKE 'lower_case_table_names'
+INFO log.py:110 ()
+INFO log.py:110 SELECT DATABASE()
+INFO log.py:110 ()
+INFO log.py:110 show collation where `Charset` = 'utf8mb4' and `Collation` = 'utf8mb4_bin'
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test plain returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test unicode returns' AS CHAR(60)) AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 SELECT CAST('test collated returns' AS CHAR CHARACTER SET utf8mb4) COLLATE utf8mb4_bin AS anon_1
+INFO log.py:110 ()
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 INSERT INTO tb_student (name, sex, class_number, age, description) VALUES (%s, %s, %s, %s, %s)
+INFO log.py:110 ('大熊', 1, '333', '22', None)
+INFO log.py:110 COMMIT
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:43] "POST /add_student HTTP/1.1" 302 -
+INFO log.py:110 BEGIN (implicit)
+INFO log.py:110 SELECT tb_student.id AS tb_student_id, tb_student.name AS tb_student_name, tb_student.sex AS tb_student_sex, tb_student.class_number AS tb_student_class_number, tb_student.age AS tb_student_age, tb_student.description AS tb_student_description 
+FROM tb_student
+INFO log.py:110 ()
+INFO log.py:110 ROLLBACK
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:00:43] "GET / HTTP/1.1" 200 -
+INFO _internal.py:122 127.0.0.1 - - [30/May/2019 21:01:02] "GET /add_student HTTP/1.1" 200 -

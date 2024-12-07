@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>学生成绩系统录入</title>
+    <style>
+    body,div,table,tr,th,td,a{
+        padding:0;
+        margin: 0;
+        color: #333;
+        font-size: 12px;
+        font-weight: normal;
+        line-height: 120%;
+        text-decoration: none;
+    }
+    .box{
+        width: 80%;
+        margin: 20px auto;
+    }
+    .table,td,th{
+        border-collapse: collapse;
+        border: 1px solid #ccc;
+        padding: 5px;
+    }
+    .table tr:nth-child(odd){
+        background: #eee;
+    }
+    .btn{
+        background: blue;
+        color: #ffffff;
+        border-radius: 3px;
+        text-align: center;
+        padding: 5px;
+        font-size: 12px;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <a class="btn" href="/add_student">添加</a>
+        <table class="table">
+            <tr>
+                <th>编号</th>
+                <th>姓名</th>
+                <th>班级</th>
+                <th>年龄</th>
+                <th>性别</th>
+                <th>操作</th>
+            </tr>
+            {% for student in g.student_list %}
+            <tr>
+                <td>{{ student.id }}</td>
+                <td>{{ student.name }}</td>
+                <td>{{ student.class_number }}</td>
+                <td>{{ student.age }}</td>
+                <td>{{ "男" if student.sex else "女" }}</td>
+                <td>
+                    <a href="">编辑</a>
+                    <a href="">删除</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+</html>

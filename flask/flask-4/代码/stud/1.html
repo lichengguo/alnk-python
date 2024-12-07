@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scala=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <title>Title</title>
+    <style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    html{
+        font-size: 10px;
+    }
+    div{
+        font-size: 2rem;
+    }
+
+    @media screen and (min-width:600px) and (max-width:900px){
+      html {
+          font-size:20px;
+          background-color: orange;
+      }
+
+    }
+
+    @media screen and (max-width:320px){
+      html {
+          font-size:5px;
+          background: blue;
+      }
+    }
+
+    .box{
+        width: 32rem;
+        height: 100px;
+        background: #f00;
+    }
+    </style>
+</head>
+<body>
+    <!-- iphone 小屏幕 box宽度时320, 中等屏幕, box 宽度时480, -->
+    <div>一段文本</div>
+    <div class="box"></div>
+</body>
+</html>

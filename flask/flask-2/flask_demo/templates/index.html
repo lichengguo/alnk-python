@@ -1,0 +1,121 @@
+inde<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{title}}</title>
+</head>
+<body>
+    <h1>{{title}}</h1>
+    <table border="1" width="400">
+        <tr>
+            <th>ID</th>
+            <th>姓名</th>
+            <th>存款</th>
+        </tr>
+        <tr>
+            <td>{{ dict1["id"] }}</td>
+            <td>{{ dict1["username"] }}</td>
+            <td>{{ dict1["money"] }}</td>
+        </tr>
+        <tr>
+            <td>{{ dict1.id }}</td>
+            <td>{{ dict1.username }}</td>
+            <td>{{ dict1.money }}</td>
+        </tr>
+    </table>
+    <ul>
+        <li>{{ love.0 }}</li>
+        <li>{{ love.1 }}</li>
+        <li>{{ love.2 }}</li>
+
+        <li>{{ love[0] }}</li>
+        <li>{{ love[1] }}</li>
+        <li>{{ love[2] }}</li>
+
+        {# for循环也支持多层的嵌套或者其他语句 #}
+        {% for item in love %}
+        <li>{{ item }}</li>
+        {% endfor %}
+
+    </ul>
+
+    {# 这里是if判断,if还可以支持多个条件的判断 #}
+    {% if dict1.money < 20 %}
+        <p>存款太少了,需要充值</p>
+    {% endif %}
+
+    {# 特殊变量 #}
+    {# 支持直接读取配置信息 #}
+    <p>{{ config.SECRET_KEY }}</p>
+
+    {# 支持获取请求信息 #}
+    <p>{{ request.method }}</p>
+
+    {# 支持获取session数据 #}
+    <p>{{ session.username }}</p>
+
+    {# 支持获取g变量 #}
+    <p>{{ g.list1 }}</p>
+
+    {# 支持使用url_for生成地址 #}
+    <a href="{{ url_for("set_session") }}">跳转到sesion</a>
+
+    {# for循环中还内置了循环对象loop,可以操作循环过程中的索引 #}
+    <table border="1" width="600">
+        <tr>
+            <th>序号</th>
+            <th>ID</th>
+            <th>书名</th>
+            <th>价格</th>
+        </tr>
+        {% for book in g.book_list %}
+        {% if loop.first %}
+        <tr style="background-color: orange;">
+        {% elif loop.last %}
+        <tr style="background-color: blue;color: #fff;">
+        {% else %}
+        <tr>
+        {% endif %}
+            <td>{{ loop.revindex }}</td>
+            <td>{{ "%03d" % book.id  }}</td>
+            <td>{{ book.name }}</td>
+            <td>{{ book.price }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    {# 过滤器 #}
+    {{ dict1.username | upper | reverse }}
+
+    {# 自定义过滤器 #}
+    <h1>{{ love | myrev }}</h1>
+
+    {#
+       默认情况下, flask会自动针对html标签进行实体化转移,目的时为了防止xss攻击
+       但是,我们后端也会有一些包含样式的内容要输出页面中,此时可以使用 safe 过滤器
+     #}
+    {{ g.title2 | safe }}
+
+    {# 这个过滤器会直接删除html标签,也是为了防止xss攻击,但是这个过滤器慎用,在遇到数学公式的时候,会误伤. #}
+    {{ g.title2 | striptags }}
+    {{ g.question | striptags }}
+
+
+    {# 字符长度截取 #}
+    <p>{{ 'hello every one' | truncate(9)}}</p>
+
+{% filter upper %}
+dasdasd
+dsa
+das
+ds
+ad
+<p>{{ 'hello every one' | truncate(9)}}</p>
+asd
+asdas
+{% endfilter %}
+
+{{ "hwello" }}
+
+</body>
+</html>
